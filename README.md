@@ -1,7 +1,42 @@
-# 🍔 QuickBite – MERN Stack Food Delivery Platform
+# 🍔 QuickBite — Full-Stack Food Delivery Platform
 
-A full-stack food delivery web application built using the **MERN Stack (MongoDB, Express.js, React.js, and Node.js)**. QuickBite connects customers with restaurants through an intuitive food ordering experience, while providing dedicated dashboards for restaurant owners and administrators.
+<p align="center">
+  A modern food delivery platform built with the MERN stack.
+  <br />
+  Connecting customers, restaurants, and administrators through one platform.
+</p>
 
+<p align="center">
+  <a href="https://quickbite-frontend-phi.vercel.app/">
+    <strong>🚀 Live Demo</strong>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/Meet-Kanakiya/quickbite-food-delivery">
+    <strong>📂 GitHub Repository</strong>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-API-000000?logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/MongoDB-Database-47A248?logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Vite-Frontend-646CFF?logo=vite&logoColor=white" alt="Vite" />
+</p>
+
+---
+
+## 📖 About the Project
+
+**QuickBite** is a full-stack food delivery web application developed using MongoDB, Express.js, React.js, and Node.js.
+
+It provides a complete food ordering ecosystem with three dedicated experiences:
+
+- **Customer:** Discover restaurants, explore menus, manage carts, delivery addresses, and place food orders.
+- **Restaurant Owner:** Manage restaurants, categories, food items, incoming orders, and business analytics.
+- **Administrator:** Manage users, restaurant approvals, food categories, orders, and platform operations.
+
+The project focuses on real-world full-stack development concepts, including REST API architecture, JWT authentication, role-based authorization, database management, and deployment.
 ---
 
 ## 📌 Table of Contents
