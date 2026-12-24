@@ -13,8 +13,11 @@ const app = express();
 
 // CORS configuration
 const allowedOrigins = process.env.CORS_ORIGIN
-    ? process.env.CORS_ORIGIN.split(",").map((origin) => origin.trim()).filter(Boolean)
-    : true;
+    ? process.env.CORS_ORIGIN
+        .split(",")
+        .map((origin) => origin.trim())
+        .filter(Boolean)
+    : ["http://localhost:5173"];
 
 app.use(
     cors({
@@ -22,6 +25,7 @@ app.use(
         credentials: true,
     })
 );
+
 
 // Body parsers
 app.use(express.json({ limit: "1mb" }));
