@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p align="center">
+<p align="center" padding-left="10px">
   <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Node.js-Backend-339933?logo=node.js&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-API-000000?logo=express&logoColor=white" alt="Express" />
@@ -39,80 +39,38 @@ It provides a complete food ordering ecosystem with three dedicated experiences:
 The project focuses on real-world full-stack development concepts, including REST API architecture, JWT authentication, role-based authorization, database management, and deployment.
 ---
 
-## 📌 Table of Contents
-
-- [Project Overview](#-project-overview)
-- [Key Features](#-key-features)
-- [User Roles](#-user-roles)
-- [Technology Stack](#-technology-stack)
-- [Project Architecture](#-project-architecture)
-- [Project Structure](#-project-structure)
-- [Installation and Setup](#-installation-and-setup)
-- [Environment Variables](#-environment-variables)
-- [API Modules](#-api-modules)
-- [Authentication and Security](#-authentication-and-security)
-- [Database Design](#-database-design)
-- [Deployment](#-deployment)
-- [Future Improvements](#-future-improvements)
-- [Author](#-author)
-
----
-
-## 🚀 Project Overview
-
-**QuickBite** is a full-stack food delivery platform designed to simplify online food ordering and restaurant management.
-
-The platform provides three dedicated interfaces:
-
-1. **Customer Application:** Customers can explore restaurants, browse food menus, manage their cart, place orders, and track order status.
-2. **Restaurant Owner Dashboard:** Restaurant owners can manage restaurant information, food categories, menu items, incoming orders, and business analytics.
-3. **Admin Dashboard:** Administrators can manage users, restaurants, approvals, food categories, food items, orders, and platform information.
-
-The application follows a modular architecture with a React frontend and a RESTful backend powered by Node.js and Express.js.
-
----
-
 ## ✨ Key Features
 
 ### 👤 Customer Application
-- Customer registration and login.
-- Secure JWT-based authentication.
-- Browse available restaurants.
-- Explore restaurant menus and food categories.
-- View individual food details.
-- Add and remove items from the shopping cart.
-- Update food quantities.
-- Manage delivery addresses.
-- Place food orders.
-- View order history and order details.
-- Track order status.
-- Responsive user interface.
+- User registration and login with JWT authentication.
+- Browse available restaurants and food items.
+- Explore food categories and restaurant menus.
+- Add, update, and remove items from the shopping cart.
+- Manage multiple delivery addresses.
+- Place and track food orders.
+- View personal order history.
 
 ### 🏪 Restaurant Owner Dashboard
-- Secure restaurant owner authentication.
 - Manage multiple restaurants.
-- View restaurant dashboard and business metrics.
-- Manage food categories.
+- Create and manage food categories.
 - Add, update, and manage food items.
-- Manage food availability.
-- View incoming customer orders.
-- Update order status according to permitted transitions.
-- Manage restaurant information.
-- View sales and order analytics.
+- View and manage incoming customer orders.
+- Update order statuses through the order workflow.
 
 ### 🛡️ Admin Dashboard
-- Secure administrator authentication.
-- View platform dashboard.
-- Manage registered users.
-- View restaurant applications.
-- Approve or reject restaurant applications.
-- Manage restaurants.
-- Manage food categories and food items.
-- View and manage orders.
-- Access platform analytics.
-- Manage administrative settings.
+- Manage platform users.
+- Review and manage restaurant approvals.
+- Manage food categories and platform operations.
+- Monitor and manage orders.
 
----
+### 🔐 Security & Backend
+- JWT-based authentication.
+- Role-based access control.
+- Password hashing with bcrypt.
+- Protected API routes and authorization middleware.
+- Input validation and centralized error handling.
+- MongoDB database integration.
+- RESTful API architecture.
 
 ## 👥 User Roles
 
