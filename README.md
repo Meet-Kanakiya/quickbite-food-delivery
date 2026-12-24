@@ -470,8 +470,8 @@ The main objectives of QuickBite are:
 
 Full Stack Developer | MERN Stack Developer
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://www.linkedin.com/in/YOUR_PROFILE/
+- GitHub: https://github.com/Meet-Kanakiya/quickbite-food-delivery
+- LinkedIn: https://www.linkedin.com/meet-kanakiya-a5b951367
 
 ---
 
